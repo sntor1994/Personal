@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T02:13:21.965840+09:00",
+  "sleep": {
+    "id": null,
+    "userProfilePK": null,
+    "calendarDate": null,
+    "sleepTimeSeconds": null,
+    "napTimeSeconds": null,
+    "sleepWindowConfirmed": null,
+    "sleepWindowConfirmationType": null,
+    "sleepStartTimestampGMT": null,
+    "sleepEndTimestampGMT": null,
+    "sleepStartTimestampLocal": null,
+    "sleepEndTimestampLocal": null,
+    "autoSleepStartTimestampGMT": null,
+    "autoSleepEndTimestampGMT": null,
+    "sleepQualityTypePK": null,
+    "sleepResultTypePK": null,
+    "unmeasurableSleepSeconds": null,
+    "deepSleepSeconds": null,
+    "lightSleepSeconds": null,
+    "remSleepSeconds": null,
+    "awakeSleepSeconds": null,
+    "deviceRemCapable": false,
+    "retro": false,
+    "sleepNeed": {
+      "userProfilePk": 66475351,
+      "calendarDate": "2026-12-03",
+      "deviceId": 3469648866,
+      "timestampGmt": "2026-12-01T21:29:00",
+      "baseline": 480,
+      "actual": 530,
+      "feedback": "HIGHLY_INCREASED",
+      "trainingFeedback": "NO_CHANGE",
+      "sleepHistoryAdjustment": "INCREASING",
+      "hrvAdjustment": "INCREASING",
+      "napAdjustment": "NO_CHANGE",
+      "displayedForTheDay": true,
+      "preferredActivityTracker": true
+    }
+  },
+  "hrv": null,
+  "heart_rate": {
+    "userProfilePK": 66475351,
+    "calendarDate": "2026-12-03",
+    "startTimestampGMT": null,
+    "endTimestampGMT": null,
+    "startTimestampLocal": null,
+    "endTimestampLocal": null,
+    "maxHeartRate": null,
+    "minHeartRate": null,
+    "restingHeartRate": null,
+    "lastSevenDaysAvgRestingHeartRate": null,
+    "heartRateValueDescriptors": null,
+    "heartRateValues": null
+  },
+  "daily_summary": {
+    "data": []
+  },
+  "stress": [],
+  "body_battery": [
+    {
+      "date": "2026-12-03",
+      "charged": null,
+      "drained": null,
+      "startTimestampGMT": null,
+      "endTimestampGMT": null,
+      "startTimestampLocal": null,
+      "endTimestampLocal": null,
+      "bodyBatteryValuesArray": [
+        [
+          1796256000001,
+          null
+        ],
+        [
+          1796256000002,
+          null
+        ],
+        [
+          1796256000003,
+          null
+        ],
+        [
+          1796256000004,
+          null
+        ],
+        [
+          1796256000005,
+          null
+        ],
+        [
+          1796256000006,
+          null
+        ]
+      ],
+      "bodyBatteryValueDescriptorDTOList": null
+    }
+  ]
+}
