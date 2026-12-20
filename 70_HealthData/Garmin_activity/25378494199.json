@@ -85,10 +85,10 @@
   "qualifyingDive": false,
   "activityUUID": "64ad6eb7-c72f-4e4f-b979-288b706261c8",
   "pr": false,
-  "manualActivity": false,
-  "parent": false,
   "decoDive": false,
   "elevationCorrected": false,
   "autoCalcCalories": false,
-  "favorite": false
+  "favorite": false,
+  "manualActivity": false,
+  "parent": false
 }
