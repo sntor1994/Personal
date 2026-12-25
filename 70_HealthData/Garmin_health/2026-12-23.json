@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-24T11:11:20.635986+09:00",
+  "fetched_at": "2026-12-25T11:07:07.668056+09:00",
   "sleep": {
     "id": 1797945926000,
     "userProfilePK": 66475351,
@@ -586,16 +586,6 @@
     "minHeartRate": 48,
     "restingHeartRate": 50,
     "lastSevenDaysAvgRestingHeartRate": 48,
-    "heartRateValueDescriptors": [
-      {
-        "index": 0,
-        "key": "timestamp"
-      },
-      {
-        "index": 1,
-        "key": "heartrate"
-      }
-    ],
     "heartRateValues": [
       [
         1797951600000,
@@ -3373,6 +3363,16 @@
         1798037880000,
         58
       ]
+    ],
+    "heartRateValueDescriptors": [
+      {
+        "index": 0,
+        "key": "timestamp"
+      },
+      {
+        "index": 1,
+        "key": "heartrate"
+      }
     ]
   },
   "daily_summary": {
