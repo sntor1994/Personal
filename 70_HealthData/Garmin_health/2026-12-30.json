@@ -1,0 +1,1468 @@
+{
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T11:23:12.588544+09:00",
+  "sleep": {
+    "id": 1798560225000,
+    "userProfilePK": 66475351,
+    "calendarDate": "2026-12-30",
+    "sleepTimeSeconds": 16380,
+    "napTimeSeconds": 2280,
+    "sleepWindowConfirmed": true,
+    "sleepWindowConfirmationType": "enhanced_confirmed_final",
+    "sleepStartTimestampGMT": 1798560225000,
+    "sleepEndTimestampGMT": 1798578345000,
+    "sleepStartTimestampLocal": 1798592625000,
+    "sleepEndTimestampLocal": 1798610745000,
+    "autoSleepStartTimestampGMT": null,
+    "autoSleepEndTimestampGMT": null,
+    "sleepQualityTypePK": null,
+    "sleepResultTypePK": null,
+    "unmeasurableSleepSeconds": 0,
+    "deepSleepSeconds": 3240,
+    "lightSleepSeconds": 12000,
+    "remSleepSeconds": 1140,
+    "awakeSleepSeconds": 1740,
+    "deviceRemCapable": true,
+    "retro": false,
+    "sleepFromDevice": true,
+    "averageRespirationValue": 17.0,
+    "lowestRespirationValue": 12.0,
+    "highestRespirationValue": 22.0,
+    "awakeCount": 1,
+    "avgSleepStress": 35.0,
+    "ageGroup": "ADULT",
+    "avgHeartRate": 65.0,
+    "sleepScoreFeedback": "NEGATIVE_SHORT_AND_NONRECOVERING",
+    "sleepScoreInsight": "NEGATIVE_STRESSFUL_DAY",
+    "sleepScorePersonalizedInsight": "STRESS_NEG_GOOD_OR_WORSE_SLEEP_STRESSFUL_DAY",
+    "sleepScores": {
+      "totalDuration": {
+        "qualifierKey": "POOR",
+        "optimalStart": 28800.0,
+        "optimalEnd": 28800.0
+      },
+      "stress": {
+        "qualifierKey": "POOR",
+        "optimalStart": 0.0,
+        "optimalEnd": 15.0
+      },
+      "awakeCount": {
+        "qualifierKey": "FAIR",
+        "optimalStart": 0.0,
+        "optimalEnd": 1.0
+      },
+      "overall": {
+        "value": 50,
+        "qualifierKey": "POOR"
+      },
+      "remPercentage": {
+        "value": 7,
+        "qualifierKey": "POOR",
+        "optimalStart": 21.0,
+        "optimalEnd": 31.0,
+        "idealStartInSeconds": 3439.8,
+        "idealEndInSeconds": 5077.8
+      },
+      "restlessness": {
+        "qualifierKey": "GOOD",
+        "optimalStart": 0.0,
+        "optimalEnd": 5.0
+      },
+      "lightPercentage": {
+        "value": 73,
+        "qualifierKey": "FAIR",
+        "optimalStart": 30.0,
+        "optimalEnd": 64.0,
+        "idealStartInSeconds": 4914.0,
+        "idealEndInSeconds": 10483.2
+      },
+      "deepPercentage": {
+        "value": 20,
+        "qualifierKey": "EXCELLENT",
+        "optimalStart": 16.0,
+        "optimalEnd": 33.0,
+        "idealStartInSeconds": 2620.8,
+        "idealEndInSeconds": 5405.4
+      }
+    },
+    "sleepVersion": 2,
+    "sleepNeed": {
+      "userProfilePk": 66475351,
+      "calendarDate": "2026-12-30",
+      "deviceId": 3469648866,
+      "timestampGmt": "2026-12-29T14:53:33",
+      "baseline": 480,
+      "actual": 500,
+      "feedback": "INCREASED",
+      "trainingFeedback": "DAILY_ACTIVITY",
+      "sleepHistoryAdjustment": "NO_CHANGE",
+      "hrvAdjustment": "INCREASING",
+      "napAdjustment": "NO_CHANGE",
+      "displayedForTheDay": true,
+      "preferredActivityTracker": true
+    },
+    "nextSleepNeed": {
+      "userProfilePk": 66475351,
+      "calendarDate": "2026-12-31",
+      "deviceId": 3469648866,
+      "timestampGmt": "2026-12-29T23:54:10",
+      "baseline": 480,
+      "actual": 540,
+      "feedback": "HIGHLY_INCREASED",
+      "trainingFeedback": "NO_CHANGE",
+      "sleepHistoryAdjustment": "INCREASING",
+      "hrvAdjustment": "INCREASING",
+      "napAdjustment": "DECREASING",
+      "displayedForTheDay": true,
+      "preferredActivityTracker": true
+    }
+  },
+  "hrv": {
+    "userProfilePk": 66475351,
+    "hrvSummary": {
+      "calendarDate": "2026-12-30",
+      "weeklyAvg": 42,
+      "lastNightAvg": 31,
+      "lastNight5MinHigh": 39,
+      "baseline": {
+        "lowUpper": 43,
+        "balancedLow": 45,
+        "balancedUpper": 54,
+        "markerValue": 0.076049805
+      },
+      "status": "LOW",
+      "feedbackPhrase": "HRV_LOW_7",
+      "createTimeStamp": "2026-12-29T21:13:28.887"
+    },
+    "hrvReadings": [
+      {
+        "hrvValue": 24,
+        "readingTimeGMT": "2026-12-29T16:04:03.0",
+        "readingTimeLocal": "2026-12-30T01:04:03.0"
+      },
+      {
+        "hrvValue": 33,
+        "readingTimeGMT": "2026-12-29T16:09:03.0",
+        "readingTimeLocal": "2026-12-30T01:09:03.0"
+      },
+      {
+        "hrvValue": 32,
+        "readingTimeGMT": "2026-12-29T16:14:03.0",
+        "readingTimeLocal": "2026-12-30T01:14:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T16:19:03.0",
+        "readingTimeLocal": "2026-12-30T01:19:03.0"
+      },
+      {
+        "hrvValue": 26,
+        "readingTimeGMT": "2026-12-29T16:24:03.0",
+        "readingTimeLocal": "2026-12-30T01:24:03.0"
+      },
+      {
+        "hrvValue": 25,
+        "readingTimeGMT": "2026-12-29T16:29:03.0",
+        "readingTimeLocal": "2026-12-30T01:29:03.0"
+      },
+      {
+        "hrvValue": 26,
+        "readingTimeGMT": "2026-12-29T16:34:03.0",
+        "readingTimeLocal": "2026-12-30T01:34:03.0"
+      },
+      {
+        "hrvValue": 25,
+        "readingTimeGMT": "2026-12-29T16:39:03.0",
+        "readingTimeLocal": "2026-12-30T01:39:03.0"
+      },
+      {
+        "hrvValue": 27,
+        "readingTimeGMT": "2026-12-29T16:44:03.0",
+        "readingTimeLocal": "2026-12-30T01:44:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T16:49:03.0",
+        "readingTimeLocal": "2026-12-30T01:49:03.0"
+      },
+      {
+        "hrvValue": 36,
+        "readingTimeGMT": "2026-12-29T16:54:03.0",
+        "readingTimeLocal": "2026-12-30T01:54:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T16:59:03.0",
+        "readingTimeLocal": "2026-12-30T01:59:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T17:04:03.0",
+        "readingTimeLocal": "2026-12-30T02:04:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T17:09:03.0",
+        "readingTimeLocal": "2026-12-30T02:09:03.0"
+      },
+      {
+        "hrvValue": 27,
+        "readingTimeGMT": "2026-12-29T17:14:03.0",
+        "readingTimeLocal": "2026-12-30T02:14:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T17:19:03.0",
+        "readingTimeLocal": "2026-12-30T02:19:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T17:24:03.0",
+        "readingTimeLocal": "2026-12-30T02:24:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T17:29:03.0",
+        "readingTimeLocal": "2026-12-30T02:29:03.0"
+      },
+      {
+        "hrvValue": 33,
+        "readingTimeGMT": "2026-12-29T17:34:03.0",
+        "readingTimeLocal": "2026-12-30T02:34:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T17:39:03.0",
+        "readingTimeLocal": "2026-12-30T02:39:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T17:44:03.0",
+        "readingTimeLocal": "2026-12-30T02:44:03.0"
+      },
+      {
+        "hrvValue": 32,
+        "readingTimeGMT": "2026-12-29T17:49:03.0",
+        "readingTimeLocal": "2026-12-30T02:49:03.0"
+      },
+      {
+        "hrvValue": 32,
+        "readingTimeGMT": "2026-12-29T17:54:03.0",
+        "readingTimeLocal": "2026-12-30T02:54:03.0"
+      },
+      {
+        "hrvValue": 39,
+        "readingTimeGMT": "2026-12-29T17:59:03.0",
+        "readingTimeLocal": "2026-12-30T02:59:03.0"
+      },
+      {
+        "hrvValue": 26,
+        "readingTimeGMT": "2026-12-29T18:04:03.0",
+        "readingTimeLocal": "2026-12-30T03:04:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T18:09:03.0",
+        "readingTimeLocal": "2026-12-30T03:09:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T18:14:03.0",
+        "readingTimeLocal": "2026-12-30T03:14:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T18:19:03.0",
+        "readingTimeLocal": "2026-12-30T03:19:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T18:24:03.0",
+        "readingTimeLocal": "2026-12-30T03:24:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T18:29:03.0",
+        "readingTimeLocal": "2026-12-30T03:29:03.0"
+      },
+      {
+        "hrvValue": 36,
+        "readingTimeGMT": "2026-12-29T18:34:03.0",
+        "readingTimeLocal": "2026-12-30T03:34:03.0"
+      },
+      {
+        "hrvValue": 36,
+        "readingTimeGMT": "2026-12-29T18:39:03.0",
+        "readingTimeLocal": "2026-12-30T03:39:03.0"
+      },
+      {
+        "hrvValue": 34,
+        "readingTimeGMT": "2026-12-29T18:44:03.0",
+        "readingTimeLocal": "2026-12-30T03:44:03.0"
+      },
+      {
+        "hrvValue": 36,
+        "readingTimeGMT": "2026-12-29T18:49:03.0",
+        "readingTimeLocal": "2026-12-30T03:49:03.0"
+      },
+      {
+        "hrvValue": 34,
+        "readingTimeGMT": "2026-12-29T18:54:03.0",
+        "readingTimeLocal": "2026-12-30T03:54:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T18:59:03.0",
+        "readingTimeLocal": "2026-12-30T03:59:03.0"
+      },
+      {
+        "hrvValue": 30,
+        "readingTimeGMT": "2026-12-29T19:04:03.0",
+        "readingTimeLocal": "2026-12-30T04:04:03.0"
+      },
+      {
+        "hrvValue": 32,
+        "readingTimeGMT": "2026-12-29T19:09:03.0",
+        "readingTimeLocal": "2026-12-30T04:09:03.0"
+      },
+      {
+        "hrvValue": 33,
+        "readingTimeGMT": "2026-12-29T19:14:03.0",
+        "readingTimeLocal": "2026-12-30T04:14:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T19:19:03.0",
+        "readingTimeLocal": "2026-12-30T04:19:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T19:24:03.0",
+        "readingTimeLocal": "2026-12-30T04:24:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T19:29:03.0",
+        "readingTimeLocal": "2026-12-30T04:29:03.0"
+      },
+      {
+        "hrvValue": 24,
+        "readingTimeGMT": "2026-12-29T19:34:03.0",
+        "readingTimeLocal": "2026-12-30T04:34:03.0"
+      },
+      {
+        "hrvValue": 30,
+        "readingTimeGMT": "2026-12-29T19:39:03.0",
+        "readingTimeLocal": "2026-12-30T04:39:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T19:44:03.0",
+        "readingTimeLocal": "2026-12-30T04:44:03.0"
+      },
+      {
+        "hrvValue": 34,
+        "readingTimeGMT": "2026-12-29T19:49:03.0",
+        "readingTimeLocal": "2026-12-30T04:49:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T19:54:03.0",
+        "readingTimeLocal": "2026-12-30T04:54:03.0"
+      },
+      {
+        "hrvValue": 33,
+        "readingTimeGMT": "2026-12-29T19:59:03.0",
+        "readingTimeLocal": "2026-12-30T04:59:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T20:04:03.0",
+        "readingTimeLocal": "2026-12-30T05:04:03.0"
+      },
+      {
+        "hrvValue": 28,
+        "readingTimeGMT": "2026-12-29T20:09:03.0",
+        "readingTimeLocal": "2026-12-30T05:09:03.0"
+      },
+      {
+        "hrvValue": 32,
+        "readingTimeGMT": "2026-12-29T20:14:03.0",
+        "readingTimeLocal": "2026-12-30T05:14:03.0"
+      },
+      {
+        "hrvValue": 31,
+        "readingTimeGMT": "2026-12-29T20:19:03.0",
+        "readingTimeLocal": "2026-12-30T05:19:03.0"
+      },
+      {
+        "hrvValue": 33,
+        "readingTimeGMT": "2026-12-29T20:24:03.0",
+        "readingTimeLocal": "2026-12-30T05:24:03.0"
+      },
+      {
+        "hrvValue": 20,
+        "readingTimeGMT": "2026-12-29T20:29:03.0",
+        "readingTimeLocal": "2026-12-30T05:29:03.0"
+      },
+      {
+        "hrvValue": 22,
+        "readingTimeGMT": "2026-12-29T20:34:03.0",
+        "readingTimeLocal": "2026-12-30T05:34:03.0"
+      },
+      {
+        "hrvValue": 27,
+        "readingTimeGMT": "2026-12-29T20:39:03.0",
+        "readingTimeLocal": "2026-12-30T05:39:03.0"
+      },
+      {
+        "hrvValue": 30,
+        "readingTimeGMT": "2026-12-29T20:44:03.0",
+        "readingTimeLocal": "2026-12-30T05:44:03.0"
+      },
+      {
+        "hrvValue": 27,
+        "readingTimeGMT": "2026-12-29T20:49:03.0",
+        "readingTimeLocal": "2026-12-30T05:49:03.0"
+      },
+      {
+        "hrvValue": 29,
+        "readingTimeGMT": "2026-12-29T20:54:03.0",
+        "readingTimeLocal": "2026-12-30T05:54:03.0"
+      },
+      {
+        "hrvValue": 30,
+        "readingTimeGMT": "2026-12-29T20:59:03.0",
+        "readingTimeLocal": "2026-12-30T05:59:03.0"
+      },
+      {
+        "hrvValue": 24,
+        "readingTimeGMT": "2026-12-29T21:04:03.0",
+        "readingTimeLocal": "2026-12-30T06:04:03.0"
+      }
+    ],
+    "startTimestampGMT": "2026-12-29T16:03:45.0",
+    "endTimestampGMT": "2026-12-29T21:04:03.0",
+    "startTimestampLocal": "2026-12-30T01:03:45.0",
+    "endTimestampLocal": "2026-12-30T06:04:03.0",
+    "sleepStartTimestampGMT": "2026-12-29T16:03:45.0",
+    "sleepEndTimestampGMT": "2026-12-29T21:05:45.0",
+    "sleepStartTimestampLocal": "2026-12-30T01:03:45.0",
+    "sleepEndTimestampLocal": "2026-12-30T06:05:45.0"
+  },
+  "heart_rate": {
+    "userProfilePK": 66475351,
+    "calendarDate": "2026-12-30",
+    "startTimestampGMT": "2026-12-29T15:00:00.0",
+    "endTimestampGMT": "2026-12-29T21:45:00.0",
+    "startTimestampLocal": "2026-12-30T00:00:00.0",
+    "endTimestampLocal": "2026-12-31T00:00:00.0",
+    "maxHeartRate": 139,
+    "minHeartRate": 57,
+    "restingHeartRate": 54,
+    "lastSevenDaysAvgRestingHeartRate": 51,
+    "heartRateValues": [
+      [
+        1798556400000,
+        114
+      ],
+      [
+        1798556520000,
+        111
+      ],
+      [
+        1798556640000,
+        113
+      ],
+      [
+        1798556760000,
+        113
+      ],
+      [
+        1798556880000,
+        111
+      ],
+      [
+        1798557000000,
+        109
+      ],
+      [
+        1798557120000,
+        125
+      ],
+      [
+        1798557240000,
+        117
+      ],
+      [
+        1798557360000,
+        114
+      ],
+      [
+        1798557480000,
+        110
+      ],
+      [
+        1798557600000,
+        127
+      ],
+      [
+        1798557720000,
+        122
+      ],
+      [
+        1798557840000,
+        119
+      ],
+      [
+        1798557960000,
+        117
+      ],
+      [
+        1798558080000,
+        119
+      ],
+      [
+        1798558200000,
+        117
+      ],
+      [
+        1798558320000,
+        118
+      ],
+      [
+        1798558440000,
+        null
+      ],
+      [
+        1798559040000,
+        139
+      ],
+      [
+        1798559160000,
+        119
+      ],
+      [
+        1798559280000,
+        96
+      ],
+      [
+        1798559400000,
+        74
+      ],
+      [
+        1798559520000,
+        74
+      ],
+      [
+        1798559640000,
+        73
+      ],
+      [
+        1798559760000,
+        72
+      ],
+      [
+        1798559880000,
+        73
+      ],
+      [
+        1798560000000,
+        74
+      ],
+      [
+        1798560120000,
+        71
+      ],
+      [
+        1798560240000,
+        70
+      ],
+      [
+        1798560360000,
+        67
+      ],
+      [
+        1798560480000,
+        66
+      ],
+      [
+        1798560600000,
+        65
+      ],
+      [
+        1798560720000,
+        65
+      ],
+      [
+        1798560840000,
+        67
+      ],
+      [
+        1798560960000,
+        65
+      ],
+      [
+        1798561080000,
+        65
+      ],
+      [
+        1798561200000,
+        66
+      ],
+      [
+        1798561320000,
+        65
+      ],
+      [
+        1798561440000,
+        66
+      ],
+      [
+        1798561560000,
+        67
+      ],
+      [
+        1798561680000,
+        66
+      ],
+      [
+        1798561800000,
+        66
+      ],
+      [
+        1798561920000,
+        67
+      ],
+      [
+        1798562040000,
+        68
+      ],
+      [
+        1798562160000,
+        67
+      ],
+      [
+        1798562280000,
+        67
+      ],
+      [
+        1798562400000,
+        68
+      ],
+      [
+        1798562520000,
+        67
+      ],
+      [
+        1798562640000,
+        80
+      ],
+      [
+        1798562760000,
+        80
+      ],
+      [
+        1798562880000,
+        79
+      ],
+      [
+        1798563000000,
+        89
+      ],
+      [
+        1798563120000,
+        75
+      ],
+      [
+        1798563240000,
+        72
+      ],
+      [
+        1798563360000,
+        69
+      ],
+      [
+        1798563480000,
+        69
+      ],
+      [
+        1798563600000,
+        70
+      ],
+      [
+        1798563720000,
+        67
+      ],
+      [
+        1798563840000,
+        69
+      ],
+      [
+        1798563960000,
+        69
+      ],
+      [
+        1798564080000,
+        68
+      ],
+      [
+        1798564200000,
+        68
+      ],
+      [
+        1798564320000,
+        70
+      ],
+      [
+        1798564440000,
+        69
+      ],
+      [
+        1798564560000,
+        68
+      ],
+      [
+        1798564680000,
+        67
+      ],
+      [
+        1798564800000,
+        67
+      ],
+      [
+        1798564920000,
+        67
+      ],
+      [
+        1798565040000,
+        66
+      ],
+      [
+        1798565160000,
+        66
+      ],
+      [
+        1798565280000,
+        66
+      ],
+      [
+        1798565400000,
+        72
+      ],
+      [
+        1798565520000,
+        81
+      ],
+      [
+        1798565640000,
+        77
+      ],
+      [
+        1798565760000,
+        64
+      ],
+      [
+        1798565880000,
+        63
+      ],
+      [
+        1798566000000,
+        63
+      ],
+      [
+        1798566120000,
+        65
+      ],
+      [
+        1798566240000,
+        64
+      ],
+      [
+        1798566360000,
+        66
+      ],
+      [
+        1798566480000,
+        86
+      ],
+      [
+        1798566600000,
+        78
+      ],
+      [
+        1798566720000,
+        70
+      ],
+      [
+        1798566840000,
+        74
+      ],
+      [
+        1798566960000,
+        76
+      ],
+      [
+        1798567080000,
+        88
+      ],
+      [
+        1798567200000,
+        71
+      ],
+      [
+        1798567320000,
+        68
+      ],
+      [
+        1798567440000,
+        66
+      ],
+      [
+        1798567560000,
+        63
+      ],
+      [
+        1798567680000,
+        60
+      ],
+      [
+        1798567800000,
+        61
+      ],
+      [
+        1798567920000,
+        70
+      ],
+      [
+        1798568040000,
+        62
+      ],
+      [
+        1798568160000,
+        68
+      ],
+      [
+        1798568280000,
+        62
+      ],
+      [
+        1798568400000,
+        62
+      ],
+      [
+        1798568520000,
+        62
+      ],
+      [
+        1798568640000,
+        62
+      ],
+      [
+        1798568760000,
+        64
+      ],
+      [
+        1798568880000,
+        63
+      ],
+      [
+        1798569000000,
+        75
+      ],
+      [
+        1798569120000,
+        63
+      ],
+      [
+        1798569240000,
+        57
+      ],
+      [
+        1798569360000,
+        59
+      ],
+      [
+        1798569480000,
+        58
+      ],
+      [
+        1798569600000,
+        58
+      ],
+      [
+        1798569720000,
+        62
+      ],
+      [
+        1798569840000,
+        59
+      ],
+      [
+        1798569960000,
+        58
+      ],
+      [
+        1798570080000,
+        58
+      ],
+      [
+        1798570200000,
+        59
+      ],
+      [
+        1798570320000,
+        61
+      ],
+      [
+        1798570440000,
+        64
+      ],
+      [
+        1798570560000,
+        63
+      ],
+      [
+        1798570680000,
+        65
+      ],
+      [
+        1798570800000,
+        63
+      ],
+      [
+        1798570920000,
+        64
+      ],
+      [
+        1798571040000,
+        63
+      ],
+      [
+        1798571160000,
+        63
+      ],
+      [
+        1798571280000,
+        60
+      ],
+      [
+        1798571400000,
+        62
+      ],
+      [
+        1798571520000,
+        59
+      ],
+      [
+        1798571640000,
+        60
+      ],
+      [
+        1798571760000,
+        64
+      ],
+      [
+        1798571880000,
+        68
+      ],
+      [
+        1798572000000,
+        64
+      ],
+      [
+        1798572120000,
+        64
+      ],
+      [
+        1798572240000,
+        62
+      ],
+      [
+        1798572360000,
+        63
+      ],
+      [
+        1798572480000,
+        63
+      ],
+      [
+        1798572600000,
+        62
+      ],
+      [
+        1798572720000,
+        62
+      ],
+      [
+        1798572840000,
+        62
+      ],
+      [
+        1798572960000,
+        61
+      ],
+      [
+        1798573080000,
+        66
+      ],
+      [
+        1798573200000,
+        75
+      ],
+      [
+        1798573320000,
+        62
+      ],
+      [
+        1798573440000,
+        62
+      ],
+      [
+        1798573560000,
+        69
+      ],
+      [
+        1798573680000,
+        66
+      ],
+      [
+        1798573800000,
+        61
+      ],
+      [
+        1798573920000,
+        59
+      ],
+      [
+        1798574040000,
+        60
+      ],
+      [
+        1798574160000,
+        60
+      ],
+      [
+        1798574280000,
+        73
+      ],
+      [
+        1798574400000,
+        62
+      ],
+      [
+        1798574520000,
+        64
+      ],
+      [
+        1798574640000,
+        65
+      ],
+      [
+        1798574760000,
+        61
+      ],
+      [
+        1798574880000,
+        61
+      ],
+      [
+        1798575000000,
+        66
+      ],
+      [
+        1798575120000,
+        64
+      ],
+      [
+        1798575240000,
+        59
+      ],
+      [
+        1798575360000,
+        57
+      ],
+      [
+        1798575480000,
+        58
+      ],
+      [
+        1798575600000,
+        60
+      ],
+      [
+        1798575720000,
+        58
+      ],
+      [
+        1798575840000,
+        68
+      ],
+      [
+        1798575960000,
+        70
+      ],
+      [
+        1798576080000,
+        68
+      ],
+      [
+        1798576200000,
+        69
+      ],
+      [
+        1798576320000,
+        62
+      ],
+      [
+        1798576440000,
+        70
+      ],
+      [
+        1798576560000,
+        69
+      ],
+      [
+        1798576680000,
+        61
+      ],
+      [
+        1798576800000,
+        59
+      ],
+      [
+        1798576920000,
+        63
+      ],
+      [
+        1798577040000,
+        71
+      ],
+      [
+        1798577160000,
+        64
+      ],
+      [
+        1798577280000,
+        61
+      ],
+      [
+        1798577400000,
+        59
+      ],
+      [
+        1798577520000,
+        60
+      ],
+      [
+        1798577640000,
+        61
+      ],
+      [
+        1798577760000,
+        59
+      ],
+      [
+        1798577880000,
+        60
+      ],
+      [
+        1798578000000,
+        60
+      ],
+      [
+        1798578120000,
+        62
+      ],
+      [
+        1798578240000,
+        65
+      ],
+      [
+        1798578360000,
+        71
+      ],
+      [
+        1798578480000,
+        70
+      ],
+      [
+        1798578600000,
+        70
+      ],
+      [
+        1798578720000,
+        74
+      ],
+      [
+        1798578840000,
+        83
+      ],
+      [
+        1798578960000,
+        92
+      ],
+      [
+        1798579080000,
+        98
+      ],
+      [
+        1798579200000,
+        88
+      ],
+      [
+        1798579320000,
+        86
+      ],
+      [
+        1798579440000,
+        83
+      ],
+      [
+        1798579560000,
+        83
+      ],
+      [
+        1798579680000,
+        69
+      ],
+      [
+        1798579800000,
+        65
+      ],
+      [
+        1798579920000,
+        65
+      ],
+      [
+        1798580040000,
+        64
+      ],
+      [
+        1798580160000,
+        63
+      ],
+      [
+        1798580280000,
+        61
+      ],
+      [
+        1798580400000,
+        62
+      ],
+      [
+        1798580520000,
+        63
+      ],
+      [
+        1798580640000,
+        63
+      ]
+    ],
+    "heartRateValueDescriptors": [
+      {
+        "index": 0,
+        "key": "timestamp"
+      },
+      {
+        "index": 1,
+        "key": "heartrate"
+      }
+    ]
+  },
+  "daily_summary": {
+    "data": [
+      {
+        "uuid": "da3d7b74-05b4-4dc6-91d5-f23685939d50",
+        "userProfilePk": 66475351,
+        "calendarDate": "2026-12-30",
+        "source": "garmin",
+        "includesWellnessData": true,
+        "includesActivityData": false,
+        "wellnessChronology": {
+          "startTimestampGmt": "2026-12-29T15:00:00.0",
+          "startTimestampLocal": "2026-12-30T00:00:00.0",
+          "endTimestampGmt": "2026-12-29T21:45:00.0",
+          "endTimestampLocal": "2026-12-30T06:45:00.0",
+          "totalDurationInMillis": 24300000
+        },
+        "movement": {
+          "steps": {
+            "goal": 9560,
+            "value": 1575,
+            "distanceInMeters": 1211.0
+          },
+          "pushes": {},
+          "floorsAscended": {
+            "goal": 10,
+            "value": 4,
+            "distanceInMeters": 12.55
+          },
+          "floorsDescended": {
+            "value": 1,
+            "distanceInMeters": 3.2
+          }
+        },
+        "calories": {
+          "burnedResting": 480,
+          "burnedActive": 97,
+          "burnedTotal": 577
+        },
+        "heartRate": {
+          "minValue": 57,
+          "maxValue": 139,
+          "restingValue": 54
+        },
+        "intensityMinutes": {
+          "goal": 150,
+          "moderate": 1,
+          "vigorous": 1
+        },
+        "stress": {
+          "avgLevel": 36,
+          "maxLevel": 99,
+          "restProportion": 0.14,
+          "activityProportion": 0.07,
+          "uncategorizedProportion": 0.11,
+          "lowStressProportion": 0.57,
+          "mediumStressProportion": 0.1,
+          "highStressProportion": 0.01,
+          "qualifier": "unknown",
+          "totalDurationInMillis": 24300000,
+          "restDurationInMillis": 3420000,
+          "activityDurationInMillis": 1800000,
+          "uncategorizedDurationInMillis": 2580000,
+          "lowStressDurationInMillis": 13860000,
+          "mediumStressDurationInMillis": 2340000,
+          "highStressDurationInMillis": 300000
+        },
+        "bodyBattery": {
+          "minValue": 5,
+          "maxValue": 18,
+          "chargedValue": 13,
+          "drainedValue": 1,
+          "latestValue": 17,
+          "featureVersion": "3.0",
+          "dynamicFeedbackEvent": {
+            "eventTimestampGmt": "2026-12-29T21:44:47.0",
+            "bodyBatteryLevel": "VERY_LOW",
+            "feedbackLongType": "EARLY_MORNING_VERY_LOW_POOR_SLEEP_DURATION_LOW_HRV"
+          },
+          "endOfDayDynamicFeedbackEvent": {
+            "eventTimestampGmt": "2026-12-29T18:43:26.0",
+            "bodyBatteryLevel": "LOW",
+            "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_EXERCISE",
+            "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_EXERCISE_AND_BB_LOW"
+          },
+          "activityEvents": [
+            {
+              "eventType": "SLEEP",
+              "eventStartTimeGmt": "2026-12-29T16:03:45.0",
+              "eventStartTimeLocal": "2026-12-30T01:03:45.0",
+              "bodyBatteryImpact": 13,
+              "feedbackType": "NONE",
+              "shortFeedback": "NONE",
+              "deviceId": 3469648866,
+              "durationInMillis": 18120000
+            }
+          ]
+        },
+        "hydration": {},
+        "respiration": {
+          "avgValue": 18,
+          "maxValue": 22,
+          "minValue": 12,
+          "latestValue": 20,
+          "latestTimestampGmt": "2026-12-29T21:45:00.0",
+          "algorithmVersion": 200
+        },
+        "pulseOx": {
+          "avgAltitudeInMeters": 17.0
+        },
+        "jetLag": {}
+      }
+    ]
+  },
+  "stress": [
+    {
+      "calendarDate": "2026-12-30",
+      "values": {
+        "highStressDuration": 300,
+        "lowStressDuration": 13860,
+        "overallStressLevel": 36,
+        "restStressDuration": 3420,
+        "mediumStressDuration": 2340
+      }
+    }
+  ],
+  "body_battery": [
+    {
+      "date": "2026-12-30",
+      "charged": 13,
+      "drained": 1,
+      "startTimestampGMT": "2026-12-29T15:00:00.0",
+      "endTimestampGMT": "2026-12-29T21:45:00.0",
+      "startTimestampLocal": "2026-12-30T00:00:00.0",
+      "endTimestampLocal": "2026-12-30T06:45:00.0",
+      "bodyBatteryValuesArray": [
+        [
+          1798556400000,
+          5
+        ],
+        [
+          1798556400000,
+          5
+        ],
+        [
+          1798564500000,
+          5
+        ],
+        [
+          1798572420000,
+          12
+        ],
+        [
+          1798572600000,
+          12
+        ],
+        [
+          1798577640000,
+          18
+        ]
+      ],
+      "bodyBatteryValueDescriptorDTOList": [
+        {
+          "bodyBatteryValueDescriptorIndex": 0,
+          "bodyBatteryValueDescriptorKey": "timestamp"
+        },
+        {
+          "bodyBatteryValueDescriptorIndex": 1,
+          "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+        }
+      ],
+      "bodyBatteryDynamicFeedbackEvent": {
+        "eventTimestampGmt": "2026-12-29T21:44:47.0",
+        "bodyBatteryLevel": "VERY_LOW",
+        "feedbackShortType": null,
+        "feedbackLongType": "EARLY_MORNING_VERY_LOW_POOR_SLEEP_DURATION_LOW_HRV"
+      },
+      "bodyBatteryActivityEvent": [
+        {
+          "eventType": "SLEEP",
+          "eventStartTimeGmt": "2026-12-29T16:03:45.0",
+          "timezoneOffset": 32400000,
+          "durationInMilliseconds": 18120000,
+          "bodyBatteryImpact": 13,
+          "feedbackType": "NONE",
+          "shortFeedback": "NONE"
+        }
+      ],
+      "endOfDayBodyBatteryDynamicFeedbackEvent": {
+        "eventTimestampGmt": "2026-12-29T18:43:26.0",
+        "bodyBatteryLevel": "LOW",
+        "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_EXERCISE",
+        "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_ACTIVE_AND_EXERCISE_AND_BB_LOW"
+      }
+    }
+  ]
+}
