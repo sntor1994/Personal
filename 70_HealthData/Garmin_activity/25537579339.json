@@ -101,11 +101,11 @@
   "endTimeGMT": "2026-12-28 21:57:34",
   "qualifyingDive": false,
   "activityUUID": "d12ffcdb-4b7e-4cf1-aef5-7afe0fd76a17",
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
   "pr": false,
   "favorite": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "manualActivity": false,
   "decoDive": false,
+  "manualActivity": false,
   "parent": false
 }
